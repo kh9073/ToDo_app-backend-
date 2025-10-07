@@ -1,0 +1,32 @@
+[
+  {
+    "id": 101,
+    "userid": 42,
+    "title": "Finish Todo App server-side code",
+    "status": "Pending"
+  },
+  {
+    "id": 102,
+    "userid": 42,
+    "title": "Create users.json and tasks.json files",
+    "status": "Completed"
+  },
+  {
+    "id": 103,
+    "userid": 43,
+    "title": "Buy groceries",
+    "status": "Pending"
+  },
+  {
+    "id": 104,
+    "userid": 42,
+    "title": "Call client at 3 PM",
+    "status": "Pending"
+  },
+  {
+    "id": 105,
+    "userid": 43,
+    "title": "Walk the dog",
+    "status": "Completed"
+  }
+]

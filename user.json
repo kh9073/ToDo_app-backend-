@@ -1,0 +1,12 @@
+[
+  {
+    "id": 42,
+    "username": "JohnDoe",
+    "password": "hashed_password_for_johndoe"
+  },
+  {
+    "id": 43,
+    "username": "JaneSmith",
+    "password": "hashed_password_for_janesmith"
+  }
+]
