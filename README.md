@@ -113,6 +113,3 @@ Potential future enhancements:
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## Author
-
-Created by [Hitkar Miglani](https://github.com/HitkarMiglani)
